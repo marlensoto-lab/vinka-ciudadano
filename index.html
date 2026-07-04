@@ -8,14 +8,14 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   :root {
-    --rojo: #E63946;
+    --rojo: #1A73E8;
     --verde: #1D9E75;
-    --fondo: #0D1117;
-    --fondo2: #161B22;
-    --fondo3: #21262D;
-    --borde: #30363D;
-    --texto: #E6EDF3;
-    --texto2: #8B949E;
+    --fondo: #F6F8FA;
+    --fondo2: #FFFFFF;
+    --fondo3: #EEF1F5;
+    --borde: #D0D7DE;
+    --texto: #1F2328;
+    --texto2: #656D76;
     --blanco: #FFFFFF;
   }
 
@@ -114,8 +114,8 @@
   .btn-secondary:hover { border-color: var(--texto2); color: var(--texto); }
 
   .error-msg {
-    background: rgba(230, 57, 70, 0.1);
-    border: 1px solid rgba(230, 57, 70, 0.3);
+    background: rgba(26, 115, 232, 0.1);
+    border: 1px solid rgba(26, 115, 232, 0.3);
     border-radius: 8px;
     padding: 12px 16px;
     font-size: 13px;
@@ -513,11 +513,11 @@
     map = new google.maps.Map(document.getElementById('map'), {
       center: centro, zoom: 13,
       styles: [
-        { elementType: 'geometry', stylers: [{ color: '#1e2428' }] },
-        { elementType: 'labels.text.fill', stylers: [{ color: '#8b949e' }] },
-        { elementType: 'labels.text.stroke', stylers: [{ color: '#0d1117' }] },
-        { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#30363d' }] },
-        { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#0d1926' }] },
+        { elementType: 'geometry', stylers: [{ color: '#f5f5f5' }] },
+        { elementType: 'labels.text.fill', stylers: [{ color: '#616161' }] },
+        { elementType: 'labels.text.stroke', stylers: [{ color: '#f5f5f5' }] },
+        { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#ffffff' }] },
+        { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#c9e8f7' }] },
       ]
     });
     map.addListener('click', function(e) {
@@ -526,7 +526,7 @@
       if (marker) marker.setMap(null);
       marker = new google.maps.Marker({
         position: e.latLng, map: map,
-        icon: { path: google.maps.SymbolPath.CIRCLE, scale: 10, fillColor: '#E63946', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2 }
+        icon: { path: google.maps.SymbolPath.CIRCLE, scale: 10, fillColor: '#1A73E8', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2 }
       });
       document.getElementById('input-direccion').value = `${latSeleccionada.toFixed(5)}, ${lngSeleccionada.toFixed(5)}`;
     });
